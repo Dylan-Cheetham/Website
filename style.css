@@ -16,6 +16,6 @@ footer{
     background-color: #757070;
 }
 
-.render{
-    size: 20px;
+.pfp{
+    border-radius: 50%;
 }
