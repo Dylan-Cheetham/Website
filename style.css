@@ -19,3 +19,7 @@ footer{
 .avatar {
   border-radius: 50%;
 }
+a{
+    color: aqua;
+    font-weight: bold;
+}
